@@ -1,0 +1,57 @@
+[
+  {
+    "id": "login-feature",
+    "name": "Login",
+    "description": "User login functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "uri": "features/login.feature",
+    "elements": [
+      {
+        "id": "login-scenario-pass",
+        "name": "Successful Login",
+        "line": 3,
+        "keyword": "Scenario",
+        "type": "scenario",
+        "steps": [
+          {
+            "name": "I login",
+            "line": 4,
+            "keyword": "Given",
+            "result": { "status": "passed", "duration": 100 }
+          }
+        ]
+      },
+      {
+        "id": "login-scenario-fail",
+        "name": "Failed Login",
+        "line": 7,
+        "keyword": "Scenario",
+        "type": "scenario",
+        "steps": [
+          {
+            "name": "I try to login",
+            "line": 8,
+            "keyword": "Given",
+            "result": { "status": "failed", "duration": 200, "error_message": "Invalid credentials" }
+          }
+        ]
+      },
+      {
+        "id": "login-scenario-skip",
+        "name": "Skipped Login",
+        "line": 11,
+        "keyword": "Scenario",
+        "type": "scenario",
+        "steps": [
+          {
+            "name": "I am not ready",
+            "line": 12,
+            "keyword": "Given",
+            "result": { "status": "skipped" }
+          }
+        ]
+      }
+    ]
+  }
+]
